@@ -61,6 +61,7 @@ swiper: true
             <a href="{{ pub.url }}" target="_blank"><i class="fa-solid fa-download"></i></a>
           </p>
         </div>
+        {% cycle 'recent-pubs': '', '<br class="clear" />' %}
         {% endfor %}
 
         <div class="sixteen columns">&nbsp;</div>
