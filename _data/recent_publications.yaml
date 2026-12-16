@@ -21,13 +21,13 @@
   title: "Multi-Level Force Touch Discrimination on CIDs in Cars"
   authors: "<strong>Huber</strong>, Sheik-Nainar and Matic"
   venue: "Industrial Showcase Paper. In Proceedings of AutoUI '17."
-  url: "https://dl.acm.org/citation.cfm?doid=3131726.3132043"
+  url: "https://doi.org/10.1145/3131726.3132043"
 
 - cover: "images/covers/flexibles-chi2017.jpg"
   title: "Flexibles: Deformation-Aware 3D-Printed Tangibles [...]"
   authors: "Schmitz, Steimle, <strong>Huber</strong>, Dezfuli and M&uuml;hlh&auml;user"
   venue: "Full Paper. In Proceedings of CHI '17."
-  url: "https://dl.acm.org/citation.cfm?id=3025663"
+  url: "https://doi.org/10.1145/3025453.3025663"
 
 - cover: "images/covers/fingerreader.jpg"
   title: "<span style=\"letter-spacing: -0.01em\">FingerReader: A Wearable Device to Explore Printed Text on the Go</span>"

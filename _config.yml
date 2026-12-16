@@ -1,5 +1,5 @@
 title: "Prof. Dr. Jochen Huber"
-description: "Homepage of Prof. Dr. Jochen Huber"
+description: "Homepage of Prof. Dr. Jochen Huber, Professor of Computer Science at Furtwangen University. Human-Computer Interaction and Assistive Technology."
 url: "https://jochenhuber.de"
 baseurl: ""
 author: "Jochen Huber"
@@ -11,5 +11,6 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - "js/libs/backup-jquery"
+  - psd
   - "*.md"
   - "!README.md"

@@ -25,21 +25,21 @@
   section: journals
   authors: "<strong>Jochen Huber</strong>"
   title: "A Research Overview of Mobile Projected User Interfaces"
-  url: "http://link.springer.com/article/10.1007/s00287-014-0819-z"
-  venue: "In Informatik Spektrum, Special Issue on \"Interaction Beyond the Desktop\", (ahead-of-print), 1-12, 2014."
+  url: "https://doi.org/10.1007/s00287-014-0819-z"
+  venue: "In Informatik Spektrum, Special Issue on \"Interaction Beyond the Desktop\", 37(5), 464-473, 2014."
 
 - id: J02
   section: journals
   authors: "Niloofar Dezfuli, Mohammadreza Khalilbeigi, <strong>Jochen Huber</strong>, Murat &Ouml;zkokmaz and Max M&uuml;hlh&auml;user"
   title: "PalmRC: Leveraging the Palm Surface as an Imaginary Eyes-free TV Remote Control."
-  url: "http://dx.doi.org/10.1080/0144929X.2013.810781"
-  venue: "In Behaviour &amp; Information Technology, (ahead-of-print), 1-15, 2013."
+  url: "https://doi.org/10.1080/0144929X.2013.810781"
+  venue: "In Behaviour &amp; Information Technology, 33(8), 829-843, 2014."
 
 - id: J01
   section: journals
   authors: "<strong>Jochen Huber</strong> and Yun Ding"
   title: "Adapting web pages using graph partitioning algorithms for user-centric multi-device web browsing"
-  url: "http://www.springerlink.com/index/10.1007/s11042-011-0980-1"
+  url: "https://doi.org/10.1007/s11042-011-0980-1"
   venue: "In Multimedia Tools and Applications, 62(1), 209-231, Springer, 2013."
 
 # Book Chapters
@@ -72,7 +72,6 @@
   section: chapters
   authors: "Jan-Henning Raff, <strong>Jochen Huber</strong> and J&uuml;rgen Steimle"
   title: "Media Disruptions as a Support for Learning"
-  url: "http://www.waxmann.com/index.php?id=buecher&tx_p2waxmann_pi1%5Bbuch%5D=BUC121220"
   venue: "In Interdisciplinary Approaches to Technology-Enhanced Learning, Waxmann Verlag, M&uuml;nster, Germany, 2011."
 
 - id: C01
@@ -80,7 +79,6 @@
   section: chapters
   authors: "J&uuml;rgen Steimle, <strong>Jochen Huber</strong> and Stephan Lukosch"
   title: "Disruptive User Interfaces for Technology-enhanced Learning: A Taxonomy"
-  url: "http://www.waxmann.com/index.php?id=buecher&tx_p2waxmann_pi1%5Bbuch%5D=BUC121220"
   venue: "In Interdisciplinary Approaches to Technology-Enhanced Learning, Waxmann Verlag, M&uuml;nster, Germany, 2011."
 
 # Conference Papers
@@ -116,14 +114,14 @@
   section: conferences
   authors: "<strong>Jochen Huber</strong>, Mohamed Sheik-Nainar and Nada Matic"
   title: "Multi-Level Force Touch Discrimination on Central Information Displays in Cars"
-  url: "https://dl.acm.org/citation.cfm?doid=3131726.3132043"
+  url: "https://doi.org/10.1145/3131726.3132043"
   venue: "In Automotive'17: 8th International Conference on Automotive User Interfaces and Interactive Vehicular Applications, pp. 222-227, ACM, 2017."
 
 - id: C44
   section: conferences
   authors: "<strong>Jochen Huber</strong>, Mohamed Sheik-Nainar and Nada Matic"
   title: "Force-enabled Touch Input on the Steering Wheel: An Elicitation Study"
-  url: "https://dl.acm.org/citation.cfm?id=3131740"
+  url: "https://doi.org/10.1145/3131726.3131740"
   venue: "In Automotive'17: 8th International Conference on Automotive User Interfaces and Interactive Vehicular Applications, pp. 168-172, ACM, 2017."
 
 - id: C43
@@ -136,7 +134,7 @@
   section: conferences
   authors: "Martin Schmitz, J&uuml;rgen Steimle, <strong>Jochen Huber</strong>, Niloofar Dezfuli and Max M&uuml;hlh&auml;user"
   title: "Flexibles: Deformation-Aware 3D-Printed Tangibles for Capacitive Touchscreens"
-  url: "https://hci.cs.uni-saarland.de/files/2017/03/TUD-CS-2017-0028.pdf"
+  url: "https://doi.org/10.1145/3025453.3025663"
   venue: "In CHI '17: Proceedings of the 35th International conference on Human Factors in Computing Systems, ACM, pp. 1001-1014, 2017."
 
 - id: C41
@@ -163,7 +161,7 @@
   section: conferences
   authors: "Mohamed Sheik-Nainar, <strong>Jochen Huber</strong>, Raja Bose and Nada Matic"
   title: "Force-enabled TouchPad in Cars: Improving Target Selection using Absolute Input"
-  url: "http://dl.acm.org/citation.cfm?id=2892390"
+  url: "https://doi.org/10.1145/2851581.2892390"
   venue: "In CHI '16: Extended Abstracts of the 34th International Conference on Human Factors in Computing Systems, pp. 2697-2704, ACM, 2016."
 
 - id: C37
@@ -213,7 +211,7 @@
   authors: "Roman Lissermann, <strong>Jochen Huber</strong>, Martin Schmitz, J&uuml;rgen Steimle and Max M&uuml;hlh&auml;user"
   title: "Permulin: Mixed-Focus Collaboration on Multi-View Tabletops"
   url: "http://fluid.media.mit.edu/sites/default/files/2014-CHI-Permulin.pdf"
-  venue: "In CHI '14: Proceedings of the 32nd International Conference on Human Factors in Computing Systems, pp. 31910-3200, ACM, 2014."
+  venue: "In CHI '14: Proceedings of the 32nd International Conference on Human Factors in Computing Systems, pp. 3191-3200, ACM, 2014."
 
 - id: C30
   section: conferences
@@ -240,7 +238,7 @@
   section: conferences
   authors: "Kevin Fan, <strong>Jochen Huber</strong>, Suranga Nanayakkara and Masahiko Inami"
   title: "SpiderVision: Extending the Human Field of View for Augmented Awareness"
-  url: "http://dl.acm.org/citation.cfm?id=2582100"
+  url: "https://doi.org/10.1145/2582051.2582100"
   venue: "In Proceedings of the 5th Augmented Human International Conference (AH 14), Article No. 49, ACM, 2014."
 
 - id: C26
@@ -261,7 +259,7 @@
   section: conferences
   authors: "Niloofar Dezfuli, <strong>Jochen Huber</strong>, Elizabeth F. Churchill and Max M&uuml;hlh&auml;user"
   title: "CoStream: co-construction of shared experiences through mobile live video sharing"
-  url: "http://ewic.bcs.org/content/ConWebDoc/51688"
+  url: "https://doi.org/10.14236/ewic/HCI2013.7"
   venue: "In Proceedings of the 27th International BCS Human Computer Interaction Conference (BCS-HCI '13), Article 6, BCS, 2013."
 
 - id: C23
@@ -310,7 +308,7 @@
   section: conferences
   authors: "Felix Heinrichs, Daniel Schreiber, <strong>Jochen Huber</strong> and Max M&uuml;hlh&auml;user"
   title: "Toward a Theory of Interaction in Mobile Paper-Digital Ensembles"
-  url: "http://dl.acm.org/authorize?6762549"
+  url: "https://doi.org/10.1145/2207676.2208328"
   venue: "In CHI '12: Proceedings of the 30th International Conference on Human Factors in Computing Systems, pp. 1897-1900, ACM, 2012."
 
 - id: C16
@@ -345,7 +343,7 @@
   section: conferences
   authors: "<strong>Jochen Huber</strong>, J&uuml;rgen Steimle and Max M&uuml;hlh&auml;user"
   title: "A Model of Embodied Dynamic Peephole Pointing for Hidden Targets"
-  url: "http://dl.acm.org/authorize?391732"
+  url: "https://doi.org/10.14236/ewic/HCI2011.61"
   venue: "In BCS HCI '11: Proceedings of the 2011 British Computer Society Conference on Human-Computer Interaction, pp. 315-320, BCS, 2011."
 
 - id: C11
@@ -366,7 +364,6 @@
   section: conferences
   authors: "Rolf Kruse, <strong>Jochen Huber</strong>, Alexander Kulik and Jens Ziegler"
   title: "Be-greifbare Interaktionen in gemischten Wirklichkeiten"
-  url: "http://dl.mensch-und-computer.de:8080/handle/123456789/1560"
   venue: "In &quot;Workshop-Proceedings der Tagung Mensch &amp; Computer&quot;, pp. 3-5, &uuml;berMEDIEN|&Uuml;BERmorgen, Universit&auml;tsverlag Chemnitz, 2011."
 
 - id: C08
@@ -380,14 +377,12 @@
   section: conferences
   authors: "<strong>Jochen Huber</strong> and Andreas Kaminski"
   title: "E-Reading Philosophical Texts: On The Tension Between Dynamic Text Comprehension and the Irreversibility of Annotations on Paper"
-  url: "http://www.utwente.nl/gw/wijsb/organization/coeckelbergh/publications/45.pdf"
   venue: "In ecap10, Proceedings of the 8th European Conference on Philosophy and Computing, pp. 295-299, Dr. Hut, 2010."
 
 - id: C06
   section: conferences
   authors: "Kai M. H&ouml;ver, <strong>Jochen Huber</strong> and Max M&uuml;hlh&auml;user"
   title: "Q&amp;A 2.0: A System to Facilitate Interaction During and After a Lecture"
-  url: "http://editlib.org/noaccess/35927"
   venue: "In E-Learn 2010: Proc. of World Conference on E-Learning in Corporate, Government, Healthcare, and Higher Education, pp. 2544-2551, AACE, 2010."
 
 - id: C05
@@ -401,14 +396,14 @@
   section: conferences
   authors: "<strong>Jochen Huber</strong>, J&uuml;rgen Steimle, Roman Lissermann, Simon Olberding and Max M&uuml;hlh&auml;user"
   title: "Wipe'n'Watch: Spatial Interaction Techniques for Interrelated Video Collections on Mobile Devices"
-  url: "http://ewic.bcs.org/upload/pdf/ewic_hci10_paper48.pdf"
+  url: "https://doi.org/10.14236/ewic/HCI2010.50"
   venue: "In BCS HCI '10: Proceedings of the 2010 British Computer Society Conference on Human-Computer Interaction, pp. 423-427, BCS, 2010."
 
 - id: C03
   section: conferences
   authors: "<strong>Jochen Huber</strong>, J&uuml;rgen Steimle, Simon Olberding, Roman Lissermann and Max M&uuml;hlh&auml;user"
   title: "Browsing E-Lecture Libraries on Mobile Devices: A Spatial Interaction Concept"
-  url: "http://www.tk.informatik.tu-darmstadt.de/fileadmin/user_upload/Group_TK/e-lecture.pdf"
+  url: "https://doi.org/10.1109/ICALT.2010.49"
   venue: "In ICALT '10: Proc. of the 10th IEEE International Conference on Advanced Learning Technologies, pp. 151-155, IEEE Press, 2010."
 
 - id: C02
@@ -444,21 +439,19 @@
   section: workshops
   authors: "Niloofar Dezfuli, <strong>Jochen Huber</strong>, Mohammadreza Khalilbeigi and Max M&uuml;hlh&auml;user"
   title: "Towards Connected Live Event Experiences"
-  url: "http://livingroomexperience.wikispaces.com/file/view/tvux2013_submission_29.pdf/419532822/tvux2013_submission_29.pdf"
   venue: "In Proceedings of Exploring and Enhancing the User Experience for TV, Workshop in conjunction with CHI '13, 2013."
 
 - id: W06
   section: workshops
   authors: "Roman Lissermann, Benjamin Petry, Mohammadreza Khalilbeigi and <strong>Jochen Huber</strong>"
   title: "Toward Mobile Video Interaction with Rollable Displays"
-  url: "http://atlas.tk.informatik.tu-darmstadt.de/Publications/2012/ITS12-ws-video.pdf"
   venue: "Beyond Flat Displays: Towards Shaped and Deformable Interactive Surfaces, in conjunction with ITS 2012, 2012."
 
 - id: W05
   section: workshops
   authors: "Mathias Lux and <strong>Jochen Huber</strong>"
   title: "Why did you record this video? &mdash; An Exploratory Study on User Intentions for Video Production"
-  url: "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6226758"
+  url: "https://doi.org/10.1109/WIAMIS.2012.6226758"
   venue: "In Proceedings of the 13th International Workshop on Image Analysis for Multimedia Interactive Services (WIAMIS), pp. 1-4, IEEE Press, 2012."
 
 - id: W04
@@ -472,7 +465,6 @@
   section: workshops
   authors: "Andreas Kaminski and <strong>Jochen Huber</strong>"
   title: "On the Problem of Modeling Context for Embodied Interaction"
-  url: "http://www.antle.iat.sfu.ca/chi2011_EmbodiedWorkshop/Papers/AndreasKaminski_CHI11EIWkshp_ModellingContext.pdf"
   venue: "In Proceedings of Embodied Interaction: Theory and Practice in HCI, Workshop in conjunction with CHI '11, 2011."
 
 - id: W02
