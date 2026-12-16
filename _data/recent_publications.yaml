@@ -1,3 +1,16 @@
+- cover: "images/covers/blank.jpg"
+  title: "OpenGut: An Open-Source Platform for Gut-Computer Interaction Research"
+  authors: "Mysan, Ramesh, Cleveland, Hajika, Nguyen, <strong>Huber</strong>, Obrist and Nanayakkara"
+  venue: "In Proceedings of UIST '26."
+  url: "https://doi.org/10.1145/3830398.3830700"
+
+- cover: "images/covers/blank.jpg"
+  title: "VisceroHaptics: Investigating the Effects of Gut-based Audio-Haptic Feedback [...]"
+  authors: "Nguyen, Messerschmidt, <strong>Huber</strong> and Nanayakkara"
+  venue: "Full Paper. In Proceedings of CHI '26."
+  note: "[Honorable Mention]"
+  url: "https://doi.org/10.1145/3772318.3790268"
+
 - cover: "images/covers/assistive-augmentation-book.jpg"
   title: "Assistive Augmentation"
   authors: "<strong>Huber</strong>, Shilkrot, Maes and Nanayakkara"

@@ -25,7 +25,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
           <p></p>
         </div>
         {% for pub in books %}
-        <div class="one column dense"><p>_ {{ pub.id }}</p></div>
+        <div class="one column dense" id="{{ pub.anchor | default: pub.id }}"><p>_ {{ pub.id }}</p></div>
         <div class="fifteen columns dense">
           <p>
             {{ pub.authors }}<br />
@@ -42,7 +42,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
           <p></p>
         </div>
         {% for pub in journals %}
-        <div class="one column dense"><p>_ {{ pub.id }}</p></div>
+        <div class="one column dense" id="{{ pub.anchor | default: pub.id }}"><p>_ {{ pub.id }}</p></div>
         <div class="fifteen columns dense">
           <p>
             {{ pub.authors }}<br />
@@ -59,7 +59,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
           <p></p>
         </div>
         {% for pub in chapters %}
-        <div class="one column dense"><p>_ {{ pub.id }}</p></div>
+        <div class="one column dense" id="{{ pub.anchor | default: pub.id }}"><p>_ {{ pub.id }}</p></div>
         <div class="fifteen columns dense">
           <p>
             {{ pub.authors }}<br />
@@ -76,7 +76,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
           <p></p>
         </div>
         {% for pub in conferences %}
-        <div class="one column dense"><p>_ {{ pub.id }}</p></div>
+        <div class="one column dense" id="{{ pub.anchor | default: pub.id }}"><p>_ {{ pub.id }}</p></div>
         <div class="fifteen columns dense">
           <p>
             {{ pub.authors }}<br />
@@ -93,7 +93,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
           <p></p>
         </div>
         {% for pub in workshops %}
-        <div class="one column dense"><p>_ {{ pub.id }}</p></div>
+        <div class="one column dense" id="{{ pub.anchor | default: pub.id }}"><p>_ {{ pub.id }}</p></div>
         <div class="fifteen columns dense">
           <p>
             {{ pub.authors }}<br />
@@ -110,7 +110,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
           <p></p>
         </div>
         {% for pub in patents %}
-        <div class="one column"><p>_ {{ pub.id }}</p></div>
+        <div class="one column" id="{{ pub.anchor | default: pub.id }}"><p>_ {{ pub.id }}</p></div>
         <div class="fifteen columns">
           <p>
             {{ pub.authors }}<br />
@@ -127,7 +127,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
           <p></p>
         </div>
         {% for pub in theses %}
-        <div class="one column dense"><p>_ {{ pub.id }}</p></div>
+        <div class="one column dense" id="{{ pub.anchor | default: pub.id }}"><p>_ {{ pub.id }}</p></div>
         <div class="fifteen columns dense">
           <p>
             {{ pub.authors }}<br />

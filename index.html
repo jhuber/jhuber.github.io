@@ -49,7 +49,7 @@ swiper: true
         <div class="sixteen columns">
           <h4>Selected and Recent Publications</h4>
         </div>
-        {% for pub in site.data.recent_publications %}
+        {% for pub in site.data.recent_publications limit: site.recent_publications_max %}
         <div class="one column">
           <img src="{{ pub.cover }}" alt="{{ pub.title | strip_html }}" loading="lazy" border="0" height="70px" />
         </div>

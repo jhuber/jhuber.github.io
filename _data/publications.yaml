@@ -44,6 +44,7 @@
 
 # Book Chapters
 - id: C05
+  anchor: CH05  # chapter IDs C01-C05 overlap with conference IDs; unique HTML anchor
   section: chapters
   authors: "Suranga Nanayakkara, <strong>Jochen Huber</strong> and Priyashri Sridhar"
   title: "Augmented Sensors"
@@ -51,6 +52,7 @@
   venue: "In Assistive Augmentation, pp. 7-21, Springer, 2018."
 
 - id: C04
+  anchor: CH04  # chapter IDs C01-C05 overlap with conference IDs; unique HTML anchor
   section: chapters
   authors: "Benjamin Petry, <strong>Jochen Huber</strong> and Suranga Nanayakkara"
   title: "Scaffolding the Music Listening and Music Making Experience for the Deaf"
@@ -58,6 +60,7 @@
   venue: "In Assistive Augmentation, pp. 23-48, Springer, 2018."
 
 - id: C03
+  anchor: CH03  # chapter IDs C01-C05 overlap with conference IDs; unique HTML anchor
   section: chapters
   authors: "Roy Shilkrot, <strong>Jochen Huber</strong>, Roger Boldu, Pattie Maes and Suranga Nanayakkara"
   title: "FingerReader: A Finger-Worn Assistive Augmentation"
@@ -65,12 +68,14 @@
   venue: "In Assistive Augmentation, pp. 151-175, Springer, 2018."
 
 - id: C02
+  anchor: CH02  # chapter IDs C01-C05 overlap with conference IDs; unique HTML anchor
   section: chapters
   authors: "Jan-Henning Raff, <strong>Jochen Huber</strong> and J&uuml;rgen Steimle"
   title: "Media Disruptions as a Support for Learning"
   venue: "In Interdisciplinary Approaches to Technology-Enhanced Learning, Waxmann Verlag, M&uuml;nster, Germany, 2011."
 
 - id: C01
+  anchor: CH01  # chapter IDs C01-C05 overlap with conference IDs; unique HTML anchor
   section: chapters
   authors: "J&uuml;rgen Steimle, <strong>Jochen Huber</strong> and Stephan Lukosch"
   title: "Disruptive User Interfaces for Technology-enhanced Learning: A Taxonomy"
@@ -81,19 +86,22 @@
   section: conferences
   authors: "Muftee Mysan, Soundarya Ramesh, Peter Cleveland, Ryo Hajika, Mia Huong Nguyen, <strong>Jochen Huber</strong>, Marianna Obrist and Suranga Nanayakkara"
   title: "OpenGut: An Open-Source Platform for Gut-Computer Interaction Research"
-  venue: "In UIST '26: Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology, ACM, to appear, 2026."
+  url: "https://doi.org/10.1145/3830398.3830700"
+  venue: "In UIST '26: Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology, ACM, 2026."
 
 - id: C48
   section: conferences
   authors: "Mia Huong Nguyen, Moritz A. Messerschmidt, <strong>Jochen Huber</strong> and Suranga Nanayakkara"
   title: "VisceroHaptics: Investigating the Effects of Gut-based Audio-Haptic Feedback on Gastric Feelings and Gastric Interoceptive Behavior"
-  venue: "In CHI '26: Proceedings of the 44th International Conference on Human Factors in Computing Systems, ACM, to appear, 2026. <br><i class=\"fa-solid fa-trophy\"></i> Honorable Mention Award."
+  url: "https://doi.org/10.1145/3772318.3790268"
+  venue: "In CHI '26: Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems, ACM, 2026. <br><i class=\"fa-solid fa-trophy\"></i> Honorable Mention Award."
 
 - id: C47
   section: conferences
   authors: "Don Samitha Elvitigala, <strong>Jochen Huber</strong> and Suranga Nanayakkara"
-  title: "Augmented Foot: A Comprehensive Survey of Foot Augmentation Devices"
-  venue: "In Augmented Humans Conference 2021 (AHs2021), to appear."
+  title: "Augmented Foot: A Comprehensive Survey of Augmented Foot Interfaces"
+  url: "https://doi.org/10.1145/3458709.3458958"
+  venue: "In Augmented Humans Conference 2021 (AHs '21), pp. 228-239, ACM, 2021."
 
 - id: C46
   section: conferences
@@ -413,6 +421,13 @@
   venue: "In MUM '08: Proc. of the 7th International ACM Conference on Mobile and Ubiquitous Multimedia, pp. 8-14, ACM Press, 2008."
 
 # Workshop Papers
+- id: W09
+  section: workshops
+  authors: "Suranga Chandima Nanayakkara, Masahiko Inami, Florian Mueller, <strong>Jochen Huber</strong>, Chitralekha Gupta, Christophe Jouffrais, Kai Kunze, Rakesh Patibanda, Samantha W. T. Chan and Moritz Alexander Messerschmidt"
+  title: "Exploring the Design Space of Assistive Augmentation"
+  url: "https://doi.org/10.1145/3582700.3582729"
+  venue: "In Augmented Humans Conference 2023 (AHs '23), pp. 371-373, ACM, 2023."
+
 - id: W08
   section: workshops
   authors: "Niloofar Dezfuli, Sebastian G&uuml;nther, Mohammadreza Khalilbeigi, Max M&uuml;hlh&auml;user and <strong>Jochen Huber</strong>"

@@ -5,21 +5,8 @@ baseurl: ""
 author: "Jochen Huber"
 markdown: kramdown
 
-# Link previews (Open Graph / Twitter card) and schema.org Person data.
-# Pages can override description, image, image_alt and twitter_card in front matter.
-og_image: "/images/profile.jpg"
-og_image_alt: "Portrait photo of Prof. Dr. Jochen Huber"
-twitter_card: "summary"
-person:
-  job_title: "Professor of Computer Science"
-  affiliation: "Furtwangen University"
-  same_as:
-    - "https://de.linkedin.com/in/jochenhuber"
-    - "https://twitter.com/JochenHuber"
-    - "https://bsky.app/profile/jochenhuber.bsky.social"
-    - "https://www.instagram.com/_jochenhuber/"
-    - "https://www.threads.com/@_jochenhuber"
-
+# Maximum number of entries in "Selected and Recent Publications" on the home page.
+recent_publications_max: 4
 exclude:
   - Gemfile
   - Gemfile.lock
