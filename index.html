@@ -16,15 +16,18 @@ swiper: true
               </div>
               {% endfor %}
             </div>
+            <button type="button" class="slider-toggle" id="slider-toggle" aria-label="Pause slideshow">
+              <i class="fa-solid fa-pause" aria-hidden="true"></i>
+            </button>
           </div>
         </div>
 
         <div id="intro-news-row">
           <div class="eight columns">
-            <h4>Hello!</h4>
+            <h2 class="h4">Hello!</h2>
             <p>
               I am Professor of Computer Science at
-              <a href="https://www.hfu-campus-tuttlingen.de" target="_blank">Furtwangen University</a>.
+              <a href="https://www.hfu-campus-tuttlingen.de" target="_blank" rel="noopener">Furtwangen University</a>.
               My work is situated at the intersection of Human-Computer
               Interaction and Assistive Technology. I design, implement and study
               novel input technology in the areas of mobile, tangible &amp;
@@ -47,18 +50,18 @@ swiper: true
         </div>
 
         <div class="sixteen columns">
-          <h4>Selected and Recent Publications</h4>
+          <h2 class="h4">Selected and Recent Publications</h2>
         </div>
         {% for pub in site.data.recent_publications limit: site.recent_publications_max %}
         <div class="one column">
-          <img src="{{ pub.cover }}" alt="{{ pub.title | strip_html }}" loading="lazy" border="0" height="70px" />
+          <img src="{{ pub.cover }}" alt="{{ pub.title | strip_html }}" loading="lazy" style="height: 70px" />
         </div>
         <div class="seven columns">
           <p>
             {{ pub.title }}
             <br />{{ pub.authors }}
             <br />{{ pub.venue }}{% if pub.note %} <span style="font-size:smaller">{{ pub.note }}</span>{% endif %} &nbsp;
-            <a href="{{ pub.url }}" target="_blank"><i class="fa-solid fa-download"></i></a>
+            <a href="{{ pub.url }}" target="_blank" rel="noopener" aria-label="Open paper: {{ pub.title | strip_html | escape }}"><i class="fa-solid fa-download" aria-hidden="true"></i></a>
           </p>
         </div>
         {% cycle 'recent-pubs': '', '<br class="clear" />' %}

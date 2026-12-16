@@ -102,6 +102,14 @@ www.typeandgrids.com
       .swiper { width: 100%; height: auto; border-radius: 4px; }
       .swiper-slide img { width: 100%; height: auto; display: block; object-fit: cover; }
       .slider-wrapper.sixteen.columns .swiper { max-width: 100%; }
+      .slider-toggle {
+        position: absolute; right: 10px; bottom: 10px; z-index: 10;
+        width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%;
+        background: rgba(0, 0, 0, 0.55); color: #fff; font-size: 14px; line-height: 36px;
+        text-align: center; cursor: pointer;
+      }
+      .slider-toggle:hover { background: rgba(0, 0, 0, 0.75); }
+      .slider-toggle:focus-visible { outline: 3px solid #0d8ebd; outline-offset: 2px; }
     </style>
     {% endif %}
   </head>
@@ -110,7 +118,7 @@ www.typeandgrids.com
       <!-- Header begins -->
       <header class="sixteen columns">
         <div id="logo">
-          <h1>Jochen Huber</h1>
+          <p class="h1">Jochen Huber</p>
         </div>
         <nav>
           <ul>
@@ -124,14 +132,16 @@ www.typeandgrids.com
       </header>
       <!-- Header ends -->
 
-      {{ content }}
+      <main>
+{{ content }}
+      </main>
 
       <!-- Footer begins -->
       <footer class="sixteen columns">
         <hr />
         <ul id="footerLinks">
           <li>&copy; 2026 Jochen Huber. All rights reserved.</li>
-          <li>jochen.huber <i class="fa-solid fa-bullseye"></i> hs-furtwangen.de</li>
+          <li>jochen.huber <i class="fa-solid fa-bullseye" role="img" aria-label="at"></i> hs-furtwangen.de</li>
           <li>
             <a href="https://de.linkedin.com/in/jochenhuber" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>&nbsp;&nbsp;
             <a href="https://www.instagram.com/_jochenhuber/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (@_jochenhuber)" title="Instagram (@_jochenhuber)"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>&nbsp;&nbsp;
@@ -168,6 +178,20 @@ www.typeandgrids.com
             autoHeight: false,
             initialSlide: Math.floor(Math.random() * {{ site.data.slides | size | default: 9 }}),
           });
+
+          // Pause/play control (WCAG 2.2.2). No autoplay for visitors who prefer reduced motion.
+          const toggle = document.getElementById("slider-toggle");
+          const setPlaying = function (playing) {
+            if (playing) { swiper.autoplay.start(); } else { swiper.autoplay.stop(); }
+            toggle.setAttribute("aria-label", playing ? "Pause slideshow" : "Play slideshow");
+            toggle.innerHTML = '<i class="fa-solid ' + (playing ? 'fa-pause' : 'fa-play') + '" aria-hidden="true"></i>';
+          };
+          if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            setPlaying(false);
+          }
+          if (toggle) {
+            toggle.addEventListener("click", function () { setPlaying(!swiper.autoplay.running); });
+          }
         } else {
           console.warn("Swiper library not loaded. Check CSP settings and network connection.");
         }
