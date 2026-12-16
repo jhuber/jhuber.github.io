@@ -80,12 +80,12 @@ span,
 applet,
 object,
 iframe,
-h1,
+h1, .h1,
 h2,
 h3,
-h4,
-h5,
-h6,
+h4, .h4,
+h5, .h5,
+h6, .h6,
 p,
 blockquote,
 pre,
@@ -216,25 +216,25 @@ body {
 /*===================================================================================================
 3) Typography
 ===================================================================================================*/
-h1,
+h1, .h1,
 h2,
 h3,
-h4,
-h5,
-h6 {
+h4, .h4,
+h5, .h5,
+h6 , .h6 {
   color: #222;
   font-family: Georgia, Arial, sans-serif;
   font-weight: normal;
 }
-h1 a,
+h1 a, .h1 a,
 h2 a,
 h3 a,
-h4 a,
-h5 a,
-h6 a {
+h4 a, .h4 a,
+h5 a, .h5 a,
+h6 a , .h6 a {
   font-weight: inherit;
 }
-h1 {
+h1 , .h1 {
   font-size: 46px;
   line-height: 50px;
   margin-bottom: 14px;
@@ -249,16 +249,16 @@ h3 {
   line-height: 34px;
   margin-bottom: 6px;
 }
-h4 {
+h4 , .h4 {
   font-size: 21px;
   line-height: 30px;
   margin-bottom: 6px;
 }
-h5 {
+h5 , .h5 {
   font-size: 17px;
   line-height: 24px;
 }
-h6 {
+h6 , .h6 {
   font-size: 14px;
   line-height: 21px;
 }
@@ -335,7 +335,7 @@ a:focus {
 }
 
 :focus {
-  outline: 3px solid #55b0d1;  /* theme hover colour */
+  outline: 3px solid #0b7ea7;  /* theme link colour (3:1 non-text contrast) */
   outline-offset: 2px;
 }
 p a,
@@ -809,6 +809,11 @@ legend span {
   border-bottom: none; /* border lives on #news-col; suppress duplicate */
 }
 
+/* Map on the About page: shorter on phones */
+@media only screen and (max-width: 767px) {
+  .google-maps-responsive iframe { height: 300px; }
+}
+
 /* Intro + News row: follow the responsive container widths */
 @media only screen and (min-width: 768px) and (max-width: 959px) {
   #intro-news-row { width: 768px; }
@@ -1104,7 +1109,7 @@ legend span {
 /*===================================================================================================
 16) Site styles
 ===================================================================================================*/
-h1 {
+h1 , .h1 {
   font-size: 48px;
   line-height: 1.2;
 }
@@ -1116,15 +1121,15 @@ h3 {
   font-size: 24px;
   line-height: 1.2;
 }
-h4 {
+h4 , .h4 {
   font-size: 18px;
   line-height: 1.2;
 }
-h5 {
+h5 , .h5 {
   font-size: 14px;
   line-height: 1.2;
 }
-h6 {
+h6 , .h6 {
   font-size: 12px;
   line-height: 1.2;
 }
@@ -1169,8 +1174,8 @@ header {
   margin-top: 28px;
 }
 
-#logo h1,
-#logoDetailView h1 {
+#logo h1, #logo .h1,
+#logoDetailView h1 , #logoDetailView .h1 {
   font-family: Georgia, Arial, sans-serif;
   font-weight: normal;
   font-style: normal;
@@ -1321,7 +1326,7 @@ nav ul li a:focus {
   z-index: 10;
 }
 
-.projectThumbnailHover h4 {
+.projectThumbnailHover h4 , .projectThumbnailHover .h4 {
   font-family: Georgia, Arial, sans-serif;
   font-weight: normal;
   font-style: normal;
@@ -1335,7 +1340,7 @@ nav ul li a:focus {
   display: none;
 }
 
-.projectThumbnailHover h5 {
+.projectThumbnailHover h5 , .projectThumbnailHover .h5 {
   font-family: Arial, sans-serif;
   font-weight: bold;
   font-style: normal;
@@ -1353,7 +1358,7 @@ nav ul li a:focus {
   overflow: hidden;
 }
 
-.projectInfo h4 {
+.projectInfo h4 , .projectInfo .h4 {
   font-family: Arial, sans-serif;
   font-weight: bold;
   font-style: normal;
@@ -1818,11 +1823,11 @@ code {
 
 /* Tablet portrait size to standard 960 (devices and browsers) */
 @media only screen and (min-width: 768px) and (max-width: 959px) {
-  .projectThumbnailHover h4 {
+  .projectThumbnailHover h4 , .projectThumbnailHover .h4 {
     font-size: 18px;
   }
 
-  .projectThumbnailHover h5 {
+  .projectThumbnailHover h5 , .projectThumbnailHover .h5 {
     font-size: 11px;
     padding-top: 63px;
   }
@@ -1838,8 +1843,8 @@ code {
 
 /* All mobile sizes (devices and browser) */
 @media only screen and (max-width: 767px) {
-  #logo h1,
-  #logoDetailView h1 {
+  #logo h1, #logo .h1,
+  #logoDetailView h1 , #logoDetailView .h1 {
     font-size: 30px;
     line-height: 1.1;
   }
@@ -1912,8 +1917,8 @@ code {
 
 /* Mobile portrait size to mobile landscape size (devices and browsers) */
 @media only screen and (max-width: 479px) {
-  #logo h1,
-  #logoDetailView h1 {
+  #logo h1, #logo .h1,
+  #logoDetailView h1 , #logoDetailView .h1 {
     font-size: 30px;
   }
 
@@ -1927,11 +1932,11 @@ code {
     font-size: 24px;
   }
 
-  .projectThumbnailHover h4 {
+  .projectThumbnailHover h4 , .projectThumbnailHover .h4 {
     font-size: 14px;
   }
 
-  .projectThumbnailHover h5 {
+  .projectThumbnailHover h5 , .projectThumbnailHover .h5 {
     font-size: 11px;
     padding-top: 58px;
   }

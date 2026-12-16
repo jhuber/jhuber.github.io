@@ -24,8 +24,8 @@ Contents
 2) Styles
 ===================================================================================================*/
 
-#logo h1,
-#logoDetailView h1 {
+#logo h1, #logo .h1,
+#logoDetailView h1 , #logoDetailView .h1 {
   font-family: "Montserrat", Arial, sans-serif;
   font-weight: 700;
   font-style: normal;
@@ -77,7 +77,7 @@ nav ul li span,
   text-rendering: optimizeLegibility;
 }
 
-.projectThumbnailHover h4 {
+.projectThumbnailHover h4 , .projectThumbnailHover .h4 {
   font-family: "Montserrat", Arial, sans-serif;
   font-weight: 700;
   font-style: normal;
@@ -89,7 +89,7 @@ nav ul li span,
   text-rendering: auto;
 }
 
-.projectThumbnailHover h5 {
+.projectThumbnailHover h5 , .projectThumbnailHover .h5 {
   font-family: "Montserrat", Arial, sans-serif;
   font-weight: 400;
   font-style: normal;
@@ -101,7 +101,7 @@ nav ul li span,
   text-rendering: auto;
 }
 
-.projectInfo h4 {
+.projectInfo h4 , .projectInfo .h4 {
   font-family: "Montserrat", Arial, sans-serif;
   font-weight: 700;
   font-style: normal;
@@ -204,12 +204,12 @@ blockquote cite {
   text-rendering: auto;
 }
 
-h1,
+h1, .h1,
 h2,
 h3,
-h4,
-h5,
-h6 {
+h4, .h4,
+h5, .h5,
+h6 , .h6 {
   font-family: "Montserrat", Arial, sans-serif;
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -280,15 +280,15 @@ nav ul li {
   margin-bottom: 23px;
 }
 
-.projectThumbnailHover h4 {
+.projectThumbnailHover h4 , .projectThumbnailHover .h4 {
   margin-top: 40px;
 }
 
-.projectThumbnailHover h5 {
+.projectThumbnailHover h5 , .projectThumbnailHover .h5 {
   padding-top: 68px;
 }
 
-.projectInfo h4 {
+.projectInfo h4 , .projectInfo .h4 {
   padding-top: 12px;
   padding-bottom: 8px;
 }
@@ -369,11 +369,11 @@ nav ul li {
 
 /* Tablet portrait size to standard 960 (devices and browsers) */
 @media only screen and (min-width: 768px) and (max-width: 959px) {
-  .projectThumbnailHover h4 {
+  .projectThumbnailHover h4 , .projectThumbnailHover .h4 {
     font-size: 18px;
   }
 
-  .projectThumbnailHover h5 {
+  .projectThumbnailHover h5 , .projectThumbnailHover .h5 {
     font-size: 12px;
     padding-top: 60px;
   }
@@ -381,8 +381,8 @@ nav ul li {
 
 /* All mobile sizes (devices and browser) */
 @media only screen and (max-width: 767px) {
-  #logo h1,
-  #logoDetailView h1 {
+  #logo h1, #logo .h1,
+  #logoDetailView h1 , #logoDetailView .h1 {
     font-size: 26px;
     line-height: 1.1;
   }
@@ -420,8 +420,8 @@ nav ul li {
 
 /* Mobile portrait size to mobile landscape size (devices and browsers) */
 @media only screen and (max-width: 479px) {
-  #logo h1,
-  #logoDetailView h1 {
+  #logo h1, #logo .h1,
+  #logoDetailView h1 , #logoDetailView .h1 {
     font-size: 24px;
   }
 
@@ -435,11 +435,11 @@ nav ul li {
     font-size: 22px;
   }
 
-  .projectThumbnailHover h4 {
+  .projectThumbnailHover h4 , .projectThumbnailHover .h4 {
     font-size: 14px;
   }
 
-  .projectThumbnailHover h5 {
+  .projectThumbnailHover h5 , .projectThumbnailHover .h5 {
     font-size: 12px;
     padding-top: 56px;
   }

@@ -10,12 +10,12 @@ description: "Research projects by Jochen Huber in Human-Computer Interaction: m
         <div class="four columns">
           <div class="project">
             <div class="projectThumbnail">
-              <a href="{{ project.url }}" target="_blank">
+              <a href="{{ project.url }}" target="_blank" rel="noopener">
                 <img src="{{ project.image }}" alt="{{ project.name }}" class="thumbnailImage" />
               </a>
             </div>
             <div class="projectInfo">
-              <h4>{{ project.name }}</h4>
+              <h2 class="h4">{{ project.name }}</h2>
               <div class="projectNav"></div>
               <p>
                 {{ project.description }}{% if project.award_html %}<br />{{ project.award_html }}{% endif %}

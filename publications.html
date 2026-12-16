@@ -7,10 +7,10 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
       <div id="home">
         <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">Publications — Prof. Dr. Jochen Huber</h1>
         <div class="sixteen columns">
-          <h4>Publications</h4>
+          <h2 class="h4">Publications</h2>
           <p>
             Over the past few years, I have authored more than 60 scientific
-            publications (<a href="https://scholar.google.de/citations?user=5sEhF7AAAAAJ" target="_blank">G Scholar</a>).
+            publications (<a href="https://scholar.google.de/citations?user=5sEhF7AAAAAJ" target="_blank" rel="noopener">G Scholar</a>).
             The following list covers my work at Synaptics (USA &amp; Switzerland),
             MIT Media Lab (USA), Singapore University of Technology &amp; Design (Singapore),
             Technische Universit&auml;t Darmstadt (Germany) and European Media Laboratory (Germany)
@@ -21,7 +21,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
 
         {% assign books = site.data.publications | where: "section", "books" %}
         <div class="sixteen columns">
-          <h6>Books &mdash; {{ books | size }} <i class="fa-regular fa-file"></i></h6>
+          <h3 class="h6">Books &mdash; {{ books | size }} <i class="fa-regular fa-file" aria-hidden="true"></i></h3>
           <p></p>
         </div>
         {% for pub in books %}
@@ -38,7 +38,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
         {% assign journals = site.data.publications | where: "section", "journals" %}
         <div class="sixteen columns">
           <p></p>
-          <h6>Journal Articles &mdash; {{ journals | size }} <i class="fa-regular fa-file"></i></h6>
+          <h3 class="h6">Journal Articles &mdash; {{ journals | size }} <i class="fa-regular fa-file" aria-hidden="true"></i></h3>
           <p></p>
         </div>
         {% for pub in journals %}
@@ -55,7 +55,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
         {% assign chapters = site.data.publications | where: "section", "chapters" %}
         <div class="sixteen columns">
           <p></p>
-          <h6>Book Chapters &mdash; {{ chapters | size }} <i class="fa-regular fa-file"></i></h6>
+          <h3 class="h6">Book Chapters &mdash; {{ chapters | size }} <i class="fa-regular fa-file" aria-hidden="true"></i></h3>
           <p></p>
         </div>
         {% for pub in chapters %}
@@ -63,7 +63,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
         <div class="fifteen columns dense">
           <p>
             {{ pub.authors }}<br />
-            {% if pub.url %}<a href="{{ pub.url }}" target="_blank">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}<br />
+            {% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}<br />
             {{ pub.venue }}
           </p>
         </div>
@@ -72,7 +72,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
         {% assign conferences = site.data.publications | where: "section", "conferences" %}
         <div class="sixteen columns">
           <p></p>
-          <h6>Conference Papers &mdash; {{ conferences | size }} <i class="fa-regular fa-file"></i></h6>
+          <h3 class="h6">Conference Papers &mdash; {{ conferences | size }} <i class="fa-regular fa-file" aria-hidden="true"></i></h3>
           <p></p>
         </div>
         {% for pub in conferences %}
@@ -80,7 +80,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
         <div class="fifteen columns dense">
           <p>
             {{ pub.authors }}<br />
-            {% if pub.url %}<a href="{{ pub.url }}" target="_blank">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}<br />
+            {% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}<br />
             {{ pub.venue }}
           </p>
         </div>
@@ -89,7 +89,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
         {% assign workshops = site.data.publications | where: "section", "workshops" %}
         <div class="sixteen columns">
           <p></p>
-          <h6>Workshop Papers &mdash; {{ workshops | size }} <i class="fa-regular fa-file"></i></h6>
+          <h3 class="h6">Workshop Papers &mdash; {{ workshops | size }} <i class="fa-regular fa-file" aria-hidden="true"></i></h3>
           <p></p>
         </div>
         {% for pub in workshops %}
@@ -97,7 +97,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
         <div class="fifteen columns dense">
           <p>
             {{ pub.authors }}<br />
-            {% if pub.url %}<a href="{{ pub.url }}" target="_blank">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}<br />
+            {% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}<br />
             {{ pub.venue }}
           </p>
         </div>
@@ -106,7 +106,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
         {% assign patents = site.data.publications | where: "section", "patents" %}
         <div class="sixteen columns">
           <p></p>
-          <h6>Patents &mdash; {{ patents | size }} <i class="fa-regular fa-file"></i></h6>
+          <h3 class="h6">Patents &mdash; {{ patents | size }} <i class="fa-regular fa-file" aria-hidden="true"></i></h3>
           <p></p>
         </div>
         {% for pub in patents %}
@@ -123,7 +123,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
         {% assign theses = site.data.publications | where: "section", "theses" %}
         <div class="sixteen columns">
           <p></p>
-          <h6>Theses &mdash; {{ theses | size }} <i class="fa-regular fa-file"></i></h6>
+          <h3 class="h6">Theses &mdash; {{ theses | size }} <i class="fa-regular fa-file" aria-hidden="true"></i></h3>
           <p></p>
         </div>
         {% for pub in theses %}
@@ -131,7 +131,7 @@ description: "Publications by Jochen Huber: books, journal articles, conference 
         <div class="fifteen columns dense">
           <p>
             {{ pub.authors }}<br />
-            {% if pub.url %}<a href="{{ pub.url }}" target="_blank">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}<br />
+            {% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}<br />
             {{ pub.venue }}
           </p>
         </div>
