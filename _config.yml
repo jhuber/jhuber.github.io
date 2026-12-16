@@ -6,7 +6,7 @@ author: "Jochen Huber"
 markdown: kramdown
 
 # Maximum number of entries in "Selected and Recent Publications" on the home page.
-recent_publications_max: 6
+recent_publications_max: 4
 exclude:
   - Gemfile
   - Gemfile.lock
