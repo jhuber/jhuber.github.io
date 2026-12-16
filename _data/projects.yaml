@@ -22,7 +22,7 @@
 - name: "Steering Wheel Force Input"
   url: "https://dl.acm.org/citation.cfm?id=3131740"
   image: "images/projects/steering-wheel/steering-wheel-orig.jpg"
-  description: "We investigage force-enabled touch input on steering wheels and elicit an interaction language."
+  description: "We investigate force-enabled touch input on steering wheels and elicit an interaction language."
   year_start: 2016
   year_end: "today"
 
