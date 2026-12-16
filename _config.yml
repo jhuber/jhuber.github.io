@@ -24,5 +24,6 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - "js/libs/backup-jquery"
+  - psd
   - "*.md"
   - "!README.md"
