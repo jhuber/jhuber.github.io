@@ -58,7 +58,7 @@
   url: "https://doi.org/10.1145/2702123.2702421"
   image: "images/projects/fingerreader/fingerreader-orig.jpg"
   description: "The FingerReader is a wearable device that assists in reading printed text through multi-sensory cueing."
-  year_start: 2014
+  year_start: 2013
   year_end: 2015
 
 - name: "SpiderVision"
