@@ -809,6 +809,17 @@ legend span {
   border-bottom: none; /* border lives on #news-col; suppress duplicate */
 }
 
+/* Intro + News row: follow the responsive container widths */
+@media only screen and (min-width: 768px) and (max-width: 959px) {
+  #intro-news-row { width: 768px; }
+  #news-col { width: 364px; }
+}
+@media only screen and (max-width: 767px) {
+  /* Single column on phones: stack news below the intro instead of placing it off-screen */
+  #intro-news-row { width: 100%; overflow: visible; }
+  #news-col { position: static; width: auto; height: auto; overflow: visible; padding-bottom: 0; }
+}
+
 /*===================================================================================================
 11) Tablet (Portrait)
 ===================================================================================================*/
