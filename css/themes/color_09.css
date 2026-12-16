@@ -14,9 +14,9 @@ www.typeandgrids.com
 header { border-color: #0d8ebd; }
 #logo h1, #logo .h1, #logoDetailView h1 , #logoDetailView .h1 { color: #444444; }
 #logo h2, #logoDetailView h2 { color: #444444; }
-nav ul li a, nav ul li a:visited, nav ul li button { color: #0d8ebd; }
-.currentPage, button.currentPage:hover { color: #9ccfe1 !important; }
-nav ul li button:hover, nav ul li button:active, nav ul li button:focus, nav ul li a:hover, nav ul li a:active, nav ul li a:focus, #heroNav a:hover, #heroNav a:visited:hover, #heroNav a:active, #heroNav a:focus, #formSubmit:hover, .contentModule a:hover, .contentModule a:visited:hover, .contentModule a:active, .contentModule a:focus { color: #55b0d1; }
+nav ul li a, nav ul li a:visited, nav ul li button { color: #0b7ea7; }
+.currentPage, button.currentPage:hover { color: #555555 !important; }
+nav ul li button:hover, nav ul li button:active, nav ul li button:focus, nav ul li a:hover, nav ul li a:active, nav ul li a:focus, #heroNav a:hover, #heroNav a:visited:hover, #heroNav a:active, #heroNav a:focus, #formSubmit:hover, .contentModule a:hover, .contentModule a:visited:hover, .contentModule a:active, .contentModule a:focus { color: #075e7d; }
 hr, .projectInfo h4, .projectInfo .h4, .projectNav, .projectInfo, .linedList, .projectInfo li, .projectInfo p:nth-last-child(2), .linedList li, nav, blockquote, #formField, #content #heroNav ul li, #footerLinks li, #heroNav, .contentModule, .eight:nth-child(4n) .contentModule:last-child, .eight:nth-of-type(1) .contentModule:last-child { border-color: #c9c8c7; }
 #overview h3 { color: #555555; }
 .projectThumbnailHover { background-color: rgba(13, 142, 189, 0.95); }
@@ -30,10 +30,10 @@ hr, .projectInfo h4, .projectInfo .h4, .projectNav, .projectInfo, .linedList, .p
 p, li, .projectInfo p, .projectInfo li, blockquote, blockquote p, blockquote cite { color: #555555; }
 p strong, .projectInfo strong, li strong { color: #555555; }
 footer p { color: #555555; }
-footer a { color: #0d8ebd; }
+footer a { color: #0b7ea7; }
 h1, .h1, h2, h3, h4, .h4, h5, .h5, h6, .h6, #faq p:first-child, .contentModule a, .contentModule a:visited { color: #555555; }
-#heroNav a, #heroNav a:visited { color: #0d8ebd; }
-a, a:visited { color: #0d8ebd; }
-a:hover, a:active, a:focus { color: #55b0d1; }
+#heroNav a, #heroNav a:visited { color: #0b7ea7; }
+a, a:visited { color: #0b7ea7; }
+a:hover, a:active, a:focus { color: #075e7d; }
 #formField { background: #fdfdfc; }
 #formField:focus { background: #ffffff; }

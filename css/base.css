@@ -335,7 +335,7 @@ a:focus {
 }
 
 :focus {
-  outline: 3px solid #55b0d1;  /* theme hover colour */
+  outline: 3px solid #0b7ea7;  /* theme link colour (3:1 non-text contrast) */
   outline-offset: 2px;
 }
 p a,

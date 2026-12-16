@@ -95,7 +95,7 @@
   description: "This series of exhibitions portrays the history of animated type."
   year_start: 2011
   year_end: 2015
-  award_html: '<i class="fa fa-trophy"></i> <em>red<font color="red">dot</font> design award winner 2012</em>'
+  award_html: '<i class="fa fa-trophy"></i> <em>red<span style="color: #eb0000">dot</span> design award winner 2012</em>'
 
 - name: "PalmRC"
   url: "http://dl.acm.org/authorize?6762549"
